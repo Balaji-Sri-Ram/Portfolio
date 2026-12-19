@@ -14,7 +14,8 @@ import {
     Blocks,
     Triangle,
     Cloud,
-    Send
+    Send,
+    HardDrive
 } from 'lucide-react';
 
 const JavaIcon = ({ size = 32 }) => (
@@ -73,7 +74,9 @@ const skillsGrouping = [
             { name: "MySQL", Icon: Database },
             { name: "Vercel", Icon: Triangle },
             { name: "Render", Icon: Cloud },
-            { name: "Postman", Icon: Send }
+            { name: "Postman", Icon: Send },
+            { name: "AWS EC2", Icon: Server },
+            { name: "AWS S3", Icon: HardDrive }
         ]
     }
 ];

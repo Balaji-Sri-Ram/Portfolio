@@ -1,26 +1,58 @@
 import React, { useRef, useState, useEffect } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { Github, ExternalLink, ArrowUpRight, ArrowDown } from 'lucide-react';
-import byodImg from '../assets/byod.png';
-import smartParkingImg from '../assets/smart_parking.png';
 import codeconnectImg from '../assets/codeconnect.png';
-import photoboothImg from '../assets/photobooth.png';
+import kokborokImg from '../assets/kokborok.png';
+import smartParkingImg from '../assets/smart_parking.png';
+import veltrixcrmImg from '../assets/veltrixcrm.png';
+import byodImg from '../assets/byod.png';
 
 const projects = [
     {
-        title: "CodeConnect",
-        description: "A full-stack MERN coding platform helping users master algorithms and connect with companies. Features real-time code execution and interview prep.",
-        tags: ["React", "Node.js", "Express", "MongoDB"],
+        title: "CodeConnect – MERN Platform",
+        description: "A scalable full-stack platform using the MERN stack with real-time code execution and structured DSA learning paths.",
+        tags: ["MongoDB", "Express", "React", "Node.js"],
         link: "https://github.com/Balaji-Sri-Ram/CodeConnect",
         liveLink: "https://code-connect-sand-eta.vercel.app",
         date: "December 2025",
         image: codeconnectImg,
         keyFeatures: [
-            "Structured coding problem library with difficulty categorization",
-            "Detailed problem statements with input/output specifications",
-            "Multi-language in-browser code editor and execution support",
-            "Real-time code evaluation and feedback",
-            "Secure authentication and user session management",
+            "Integrated JWT-based secure authentication and RBAC",
+            "Company-focused recruitment workflows",
+            "Scalable RESTful APIs for CRUD and code execution",
+            "Leaderboard management and concurrent multi-user sessions",
+        ]
+    },
+    {
+        title: "Kokborok AI Dictionary & Translator",
+        description: "An AI-powered dictionary for Kokborok language using NLP and LLM APIs for translation and definition generation.",
+        tags: ["Python", "NLP", "LLM", "React", "TypeScript"],
+        link: "https://github.com/Balaji-Sri-Ram/Kokborok-Dictionary",
+        liveLink: "https://kokborok-lexlator.vercel.app/",
+        date: "February 2026",
+        image: kokborokImg,
+        imagePosition: "center top",
+        keyFeatures: [
+            "Real-time multilingual query processing with prompt engineering",
+            "Streamlined LLM response pipeline improving accuracy",
+            "Reduced response time by 40%",
+            "Integration with NLP and LLM APIs",
+        ]
+    },
+    {
+        title: "VeltrixCRM",
+        description: "A full-stack CRM on Laravel (MVC) and MySQL covering the complete customer lifecycle — acquisition, retention tracking, and automated SMTP-based communication workflows.",
+        tags: ["PHP", "Laravel", "MySQL", "Tailwind CSS", "JavaScript", "Three.js", "SMTP Integration"],
+        link: "https://github.com/Balaji-Sri-Ram/VeltrixCRM",
+        liveLink: "https://veltrixcrm.onrender.com/",
+        date: "Apr 2026",
+        image: veltrixcrmImg,
+        imagePosition: "center top",
+        keyFeatures: [
+            "Implemented OAuth authentication and Role-Based Access Control (RBAC)",
+            "Enforcing protected, role-specific data access for admins, agents, and customers",
+            "Responsive, performance-optimized UI with Tailwind CSS and Three.js",
+            "Interactive 3D visualizations and real-time business-intelligence dashboards"
         ]
     },
     {
@@ -37,38 +69,6 @@ const projects = [
             "Automated booking alerts and notifications",
             "Slot release and management functionality",
             "Web and mobile-based full-stack implementation",
-        ]
-    },
-    {
-        title: "PhotoBooth Chatbot",
-        description: "An engaging AI chatbot for photo booths that interacts with users in real-time. Built with a Python backend and responsive frontend.",
-        tags: ["Python", "Flask", "Dialogflow"],
-        link: "https://github.com/Balaji-Sri-Ram/PhotoBooth-Chatbot",
-        liveLink: "https://photo-booth-chatbot.vercel.app",
-        date: "November 2024",
-        image: photoboothImg,
-        keyFeatures: [
-            "AI-powered chatbot that analyzes and describes uploaded images",
-            "Supports both image upload and real-time webcam capture",
-            "Generates intelligent responses based on visual content",
-            "Interactive chat-style UI for seamless user experience",
-            "Integrates AI APIs for image understanding and response generation",
-        ]
-    },
-    {
-        title: "BYOD Management System",
-        description: "Secure web-based BYOD management system for classrooms to monitor and control student devices in real time.",
-        tags: ["PHP", "MySQL", "Tailwind", "JS"],
-        link: "https://github.com/Balaji-Sri-Ram/BYOD",
-        liveLink: null,
-        date: "April 2025",
-        image: byodImg,
-        keyFeatures: [
-            "Real-time device monitoring with online status tracking",
-            "Device registration and management using unique identifiers (MAC address)",
-            "Activity tracking and usage analytics for productivity insights",
-            "Secure user authentication and session management",
-            "Admin dashboard for centralized control and device management",
         ]
     }
 ];
@@ -89,6 +89,7 @@ const ProjectCard = ({ project, index }) => {
                     src={project.image}
                     alt={project.title}
                     className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700 ease-out"
+                    style={{ objectPosition: project.imagePosition || 'center' }}
                 />
             </div>
 
@@ -126,7 +127,7 @@ const ProjectCard = ({ project, index }) => {
                         >
                             <Github size={20} />
                             <span className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-2 py-1 text-xs text-white bg-l-text-primary dark:bg-black rounded opacity-0 group-hover/link:opacity-100 transition-opacity duration-300 pointer-events-none whitespace-nowrap">
-                                GitHub
+                                GitHub Link
                             </span>
                         </a>
                     </div>

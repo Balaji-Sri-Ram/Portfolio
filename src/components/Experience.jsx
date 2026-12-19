@@ -1,30 +1,38 @@
 import React, { useRef } from 'react';
 import { motion, useScroll } from 'framer-motion';
-import { GraduationCap, School, BookOpen } from 'lucide-react';
+import { GraduationCap, School, BookOpen, Briefcase } from 'lucide-react';
 
 const educationData = [
     {
         id: 1,
-        title: "B.Tech in Computer Science & Engineering",
-        institution: "Lovely Professional University, Punjab",
-        duration: "2023 - Present",
-        description: "CGPA : 8.40",
-        icon: <GraduationCap size={18} />
+        title: "Full Stack Developer Intern",
+        institution: "VickeyApps Technologies Pvt. Ltd. (Hyderabad Head Office) • Remote",
+        duration: "Oct 2026 – Present",
+        description: "Contributing to ohoo HRMS on the MERN stack; developed an interactive hierarchical Organizational Chart module and built a real-time, branch- and organization-wide chat application using WebSockets.",
+        icon: <Briefcase size={18} />
     },
     {
         id: 2,
+        title: "B.Tech in Computer Science & Engineering",
+        institution: "Lovely Professional University, Punjab",
+        duration: "Aug 2023 - Present",
+        description: "CGPA : 8.43",
+        icon: <GraduationCap size={18} />
+    },
+    {
+        id: 3,
         title: "Intermediate (MPC)",
         institution: "Aditya Junior College, Narsapur",
-        duration: "2021 - 2023",
+        duration: "Aug 2021 - May 2023",
         description: "Percentage : 92%",
         icon: <School size={18} />
     },
     {
-        id: 3,
+        id: 4,
         title: "Matriculation (SSC)",
         institution: "Aditya School, Narsapur",
-        duration: "2020 - 2021",
-        description: "Percentage : 90%",
+        duration: "Aug 2020 - June 2021",
+        description: "Percentage : 86.6%",
         icon: <BookOpen size={18} />
     }
 ];
@@ -57,7 +65,7 @@ const Experience = ({ theme }) => {
                         transition={{ delay: 0.1 }}
                         className="text-4xl md:text-5xl font-extrabold text-l-text-primary dark:text-[#f8f9fa] relative inline-block pb-5 tracking-tight"
                     >
-                        Education
+                        Education &amp; Internship
                         <div className="w-20 h-1 bg-brown dark:bg-primary-cyan mx-auto rounded-full mt-4 shadow-[0_0_10px_rgba(0,240,255,0.3)]" />
                     </motion.h2>
                 </div>
