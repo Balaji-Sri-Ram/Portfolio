@@ -81,7 +81,7 @@ const Achievements = ({ theme }) => {
                 `}
             </style>
 
-            <div className="container mx-auto px-6 md:px-12 max-w-7xl relative z-10">
+            <div className="container mx-auto px-2.5 sm:px-6 md:px-12 max-w-7xl relative z-10">
 
                 {/* Header Section */}
                 <div className="text-center mb-16 lg:mb-24 text-charcoal dark:text-white">
@@ -99,7 +99,7 @@ const Achievements = ({ theme }) => {
                 </div>
 
                 {/* Simplified Clean Grid Container */}
-                <div className="relative w-full mx-auto flex flex-wrap justify-center gap-3 sm:gap-6 lg:grid lg:grid-cols-3 lg:gap-10 group/timeline pb-10">
+                <div className="relative w-full mx-auto flex flex-wrap justify-center gap-4 sm:gap-6 lg:grid lg:grid-cols-3 lg:gap-10 group/timeline pb-10">
 
                     {/* ====== TIMELINE ITEMS ====== */}
                     {achievements.map((item, index) => {
@@ -110,10 +110,10 @@ const Achievements = ({ theme }) => {
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true, margin: "-50px" }}
                                 transition={{ duration: 0.8, delay: index * 0.15 }}
-                                className="relative w-[calc(50%-6px)] sm:w-[calc(50%-12px)] lg:w-full flex flex-col items-center z-10 transition-opacity duration-500 hover:!opacity-100 group-hover/timeline:opacity-50 group"
+                                className="relative w-[calc(50%-8px)] sm:w-[calc(50%-12px)] lg:w-full flex flex-col items-center z-10 transition-opacity duration-500 hover:!opacity-100 group-hover/timeline:opacity-50 group"
                             >
                                 <div className="w-full h-full">
-                                    <MagneticWrapper className="group/card relative w-full h-full flex flex-col justify-between p-3 sm:p-5 lg:p-9 rounded-2xl sm:rounded-[1.5rem] bg-white/50 dark:bg-[#09090b]/80 backdrop-blur-2xl border border-brown/10 dark:border-white/5 hover:border-brown dark:hover:border-[#00F0FF]/30 transition-all duration-500 overflow-hidden cursor-default aspect-square lg:aspect-auto lg:min-h-[310px]">
+                                    <MagneticWrapper className="group/card relative w-full h-full flex flex-col justify-between p-3 sm:p-5 lg:p-9 rounded-2xl sm:rounded-[1.5rem] bg-white/50 dark:bg-[#09090b]/80 backdrop-blur-2xl border border-brown/10 dark:border-white/5 hover:border-brown dark:hover:border-[#00F0FF]/30 transition-all duration-500 overflow-hidden cursor-default min-h-[180px] sm:min-h-[210px] lg:min-h-[310px]">
 
                                         {/* Hover Soft Light Sweep Animation passing over panel */}
                                         <div className={`absolute top-0 left-[-100%] w-1/2 h-full bg-gradient-to-r from-transparent ${theme === 'dark' ? 'via-[#00F0FF]/15' : 'via-brown/15'} to-transparent skew-x-[-20deg] group-hover/card:animate-[sweep_1.5s_ease-in-out_infinite]`} />
@@ -121,19 +121,19 @@ const Achievements = ({ theme }) => {
                                         {/* Upper Details Content Box */}
                                         <div className="relative z-10">
                                             {/* Top Monoline Icon Container */}
-                                            <div className="w-8 h-8 sm:w-10 sm:h-10 lg:w-[48px] lg:h-[48px] mb-2 sm:mb-4 lg:mb-8 rounded-lg sm:rounded-xl border border-brown/10 dark:border-white/5 bg-brown/5 dark:bg-[#121212] flex items-center justify-center text-brown dark:text-[#00F0FF] group-hover/card:scale-110 transition-transform duration-500 group-hover/card:border-brown/30 dark:group-hover/card:border-[#00F0FF]/30 relative overflow-hidden">
+                                            <div className="w-7 h-7 sm:w-10 sm:h-10 lg:w-[48px] lg:h-[48px] mb-2 sm:mb-4 lg:mb-8 rounded-lg sm:rounded-xl border border-brown/10 dark:border-white/5 bg-brown/5 dark:bg-[#121212] flex items-center justify-center text-brown dark:text-[#00F0FF] group-hover/card:scale-110 transition-transform duration-500 group-hover/card:border-brown/30 dark:group-hover/card:border-[#00F0FF]/30 relative overflow-hidden">
                                                 {/* Micro Ripple Interaction */}
                                                 <div className={`absolute inset-0 rounded-xl ${theme === 'dark' ? 'bg-[#00F0FF]/25' : 'bg-brown/25'} opacity-0 group-hover/card:animate-ping`} />
                                                 {item.icon}
                                             </div>
 
-                                            <h3 className="text-[13px] sm:text-base lg:text-[22px] font-bold text-charcoal dark:text-[#f4f4f5] mb-1 sm:mb-2 lg:mb-4 transition-colors duration-300 relative inline-block group-hover/card:text-brown dark:group-hover/card:text-white leading-tight">
+                                            <h3 className="text-[12.5px] sm:text-base lg:text-[22px] font-bold text-charcoal dark:text-[#f4f4f5] mb-1 sm:mb-2 lg:mb-4 transition-colors duration-300 relative inline-block group-hover/card:text-brown dark:group-hover/card:text-white leading-tight">
                                                 {item.title}
                                                 {/* Animated Underline */}
                                                 <span className="absolute left-0 bottom-[-3px] w-0 h-[2px] bg-brown dark:bg-[#00F0FF] transition-all duration-500 group-hover/card:w-full opacity-80" />
                                             </h3>
 
-                                            <p className="text-[10px] sm:text-xs lg:text-[14.5px] font-medium text-gray-500 dark:text-[#a1a1aa] leading-tight sm:leading-snug lg:leading-relaxed group-hover/card:text-charcoal dark:group-hover/card:text-[#d4d4d8] transition-colors duration-300">
+                                            <p className="text-[10px] sm:text-xs lg:text-[14.5px] font-medium text-gray-500 dark:text-[#a1a1aa] leading-[1.35] sm:leading-snug lg:leading-relaxed group-hover/card:text-charcoal dark:group-hover/card:text-[#d4d4d8] transition-colors duration-300">
                                                 {item.description}
                                             </p>
                                         </div>

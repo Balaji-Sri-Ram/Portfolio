@@ -70,22 +70,22 @@ const Contact = ({ theme }) => {
                     <div className="flex flex-col md:flex-row gap-7 md:gap-12">
 
                         {/* Contact Info (Floating) */}
-                        <div className="flex-1 space-y-3 sm:space-y-4 md:space-y-8" style={{ transform: "translateZ(20px)" }}>
-                            <a href="https://wa.me/917207674897" target="_blank" rel="noopener noreferrer" className="group flex items-center gap-3.5 sm:gap-4 p-3 md:p-0 rounded-xl md:rounded-none bg-brown/5 dark:bg-white/[0.04] md:bg-transparent md:dark:bg-transparent border border-brown/10 dark:border-white/10 md:border-0 text-gray-600 dark:text-gray-300 transition-colors cursor-pointer">
-                                <div className="w-10 h-10 md:w-12 md:h-12 rounded-lg bg-brown/10 dark:bg-primary-cyan/10 flex items-center justify-center text-brown dark:text-primary-cyan group-hover:scale-110 group-hover:shadow-lg transition-all shrink-0">
-                                    <Phone size={18} />
+                        <div className="flex-1 space-y-5 sm:space-y-6 md:space-y-8" style={{ transform: "translateZ(20px)" }}>
+                            <a href="https://wa.me/917207674897" target="_blank" rel="noopener noreferrer" className="group flex items-center gap-4 text-gray-600 dark:text-gray-300 transition-colors cursor-pointer">
+                                <div className="w-11 h-11 md:w-12 md:h-12 rounded-lg bg-brown/10 dark:bg-primary-cyan/10 flex items-center justify-center text-brown dark:text-primary-cyan group-hover:scale-110 group-hover:shadow-lg transition-all shrink-0">
+                                    <Phone size={20} />
                                 </div>
                                 <span className="text-sm sm:text-base font-medium tracking-wide">+91 7207674897</span>
                             </a>
-                            <a href="mailto:ramuparasa02@gmail.com" className="group flex items-center gap-3.5 sm:gap-4 p-3 md:p-0 rounded-xl md:rounded-none bg-brown/5 dark:bg-white/[0.04] md:bg-transparent md:dark:bg-transparent border border-brown/10 dark:border-white/10 md:border-0 text-gray-600 dark:text-gray-300 transition-colors cursor-pointer">
-                                <div className="w-10 h-10 md:w-12 md:h-12 rounded-lg bg-brown/10 dark:bg-primary-cyan/10 flex items-center justify-center text-brown dark:text-primary-cyan group-hover:scale-110 group-hover:shadow-lg transition-all shrink-0">
-                                    <Mail size={18} />
+                            <a href="mailto:ramuparasa02@gmail.com" className="group flex items-center gap-4 text-gray-600 dark:text-gray-300 transition-colors cursor-pointer">
+                                <div className="w-11 h-11 md:w-12 md:h-12 rounded-lg bg-brown/10 dark:bg-primary-cyan/10 flex items-center justify-center text-brown dark:text-primary-cyan group-hover:scale-110 group-hover:shadow-lg transition-all shrink-0">
+                                    <Mail size={20} />
                                 </div>
                                 <span className="text-sm sm:text-base font-medium tracking-wide break-all">ramuparasa02@gmail.com</span>
                             </a>
-                            <a href="https://maps.app.goo.gl/wkKWd26P33Eu432e9" target="_blank" rel="noopener noreferrer" className="group flex items-center gap-3.5 sm:gap-4 p-3 md:p-0 rounded-xl md:rounded-none bg-brown/5 dark:bg-white/[0.04] md:bg-transparent md:dark:bg-transparent border border-brown/10 dark:border-white/10 md:border-0 text-gray-600 dark:text-gray-300 transition-colors cursor-pointer">
-                                <div className="w-10 h-10 md:w-12 md:h-12 rounded-lg bg-brown/10 dark:bg-primary-cyan/10 flex items-center justify-center text-brown dark:text-primary-cyan group-hover:scale-110 group-hover:shadow-lg transition-all shrink-0">
-                                    <MapPin size={18} />
+                            <a href="https://maps.app.goo.gl/wkKWd26P33Eu432e9" target="_blank" rel="noopener noreferrer" className="group flex items-center gap-4 text-gray-600 dark:text-gray-300 transition-colors cursor-pointer">
+                                <div className="w-11 h-11 md:w-12 md:h-12 rounded-lg bg-brown/10 dark:bg-primary-cyan/10 flex items-center justify-center text-brown dark:text-primary-cyan group-hover:scale-110 group-hover:shadow-lg transition-all shrink-0">
+                                    <MapPin size={20} />
                                 </div>
                                 <span className="text-sm sm:text-base font-medium tracking-wide">Narsapur, Andhra Pradesh, India</span>
                             </a>

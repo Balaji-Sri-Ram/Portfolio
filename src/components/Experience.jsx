@@ -24,7 +24,7 @@ const educationData = [
         title: "Intermediate (MPC)",
         institution: "Aditya Junior College, Narsapur",
         duration: "Aug 2021 - May 2023",
-        description: "Percentage : 92%",
+        description: "Percentage : 92.1%",
         icon: <School size={18} />
     },
     {

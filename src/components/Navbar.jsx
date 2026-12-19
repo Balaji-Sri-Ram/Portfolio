@@ -357,18 +357,28 @@ const Navbar = ({ theme, toggleTheme }) => {
                                     {navLinks.map((link) => {
                                         const isActive = activeSection === link.href.slice(1);
                                         return (
-                                            <a
+                                            <button
+                                                type="button"
                                                 key={link.name}
-                                                href={link.href}
-                                                onClick={() => setIsOpen(false)}
-                                                className={`px-3.5 py-2.5 rounded-xl text-sm font-medium text-center transition-all ${
+                                                onClick={() => {
+                                                    const targetId = link.href.slice(1);
+                                                    setIsOpen(false);
+                                                    setTimeout(() => {
+                                                        const el = document.getElementById(targetId);
+                                                        if (el) {
+                                                            const top = el.getBoundingClientRect().top + window.scrollY;
+                                                            window.scrollTo({ top, behavior: 'smooth' });
+                                                        }
+                                                    }, 50);
+                                                }}
+                                                className={`px-3.5 py-2.5 rounded-xl text-sm font-medium text-center transition-all cursor-pointer ${
                                                     isActive
                                                         ? 'bg-l-accent text-white dark:bg-primary-cyan dark:text-dark-bg font-semibold shadow-sm'
                                                         : 'bg-white/60 dark:bg-white/[0.05] text-l-text-secondary dark:text-gray-200 hover:bg-l-accent/10 dark:hover:bg-primary-cyan/15'
                                                 }`}
                                             >
                                                 {link.name}
-                                            </a>
+                                            </button>
                                         );
                                     })}
                                 </div>
