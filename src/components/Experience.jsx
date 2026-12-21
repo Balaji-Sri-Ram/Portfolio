@@ -6,7 +6,8 @@ const educationData = [
     {
         id: 1,
         title: "Full Stack Developer Intern",
-        institution: "VickeyApps Technologies Pvt. Ltd. (Hyderabad Head Office) • Remote",
+        institution: "VickeyApps Technologies Pvt. Ltd.",
+        badge: "Remote",
         duration: "Oct 2026 – Present",
         description: "Contributing to ohoo HRMS on the MERN stack; developed an interactive hierarchical Organizational Chart module and built a real-time, branch- and organization-wide chat application using WebSockets.",
         icon: <Briefcase size={18} />
@@ -121,9 +122,16 @@ const Experience = ({ theme }) => {
                                             </h3>
 
                                             {/* Institution text using accent color */}
-                                            <h4 className="text-[15px] md:text-base font-medium text-l-accent dark:text-primary-cyan mb-2">
-                                                {item.institution}
-                                            </h4>
+                                            <div className="flex flex-wrap items-center gap-2.5 mb-2">
+                                                <h4 className="text-[15px] md:text-base font-medium text-l-accent dark:text-primary-cyan">
+                                                    {item.institution}
+                                                </h4>
+                                                {item.badge && (
+                                                    <span className="text-[11px] font-mono uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-l-accent/10 dark:bg-primary-cyan/10 border border-l-accent/25 dark:border-primary-cyan/25 text-l-accent dark:text-primary-cyan">
+                                                        {item.badge}
+                                                    </span>
+                                                )}
+                                            </div>
 
                                             {/* Description paragraph */}
                                             <p className="text-[14px] md:text-[15px] text-l-text-secondary/80 dark:text-[#9ca3af] leading-relaxed font-medium max-w-2xl">
